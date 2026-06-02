@@ -1,0 +1,6 @@
+{
+  "name": "FluentIT - Spoken English Mentor",
+  "description": "A minimalist, Apple-designed 90-day spoken English roadmap and mentor app for Tamil-medium students looking to crack IT interviews, complete with tracking, interactive drills, and mock interviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
